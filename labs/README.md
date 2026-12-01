@@ -49,3 +49,30 @@ sqlite3 diploma.db < db/queries.sql
 ![Context](diagrams/05-c4-context.png)
 
 ![Container](diagrams/05-c4-container.png)
+
+### 7. Интерфейс
+
+Figma: [ITMon прототипі](FIGMA_LINK_HERE)
+
+Сценарий (3-жұмыстағы Activity бойынша): жүйеге кіру → ескертуді көру → құрылғыны ашу → қашықтан команда → нәтиже → командалар кезегі → журнал.
+
+| | |
+|---|---|
+| ![01](diagrams/ui/01-login.png) 01 Кіру | ![02](diagrams/ui/02-dashboard.png) 02 Басқару тақтасы |
+| ![03](diagrams/ui/03-alerts.png) 03 Ескертулер | ![04](diagrams/ui/04-device.png) 04 Құрылғы |
+| ![05](diagrams/ui/05-command-pending.png) 05 Команда жіберілді | ![06](diagrams/ui/06-command-done.png) 06 Команда нәтижесі |
+| ![07](diagrams/ui/07-commands.png) 07 Командалар кезегі | ![08](diagrams/ui/08-audit.png) 08 Журнал |
+| ![09](diagrams/ui/09-devices.png) 09 Құрылғылар | ![10](diagrams/ui/10-thresholds.png) 10 Шекті мәндер |
+| ![11](diagrams/ui/11-reports.png) 11 Есептер | ![12](diagrams/ui/12-users.png) 12 Пайдаланушылар |
+
+Дизайн-жүйе:
+
+![Дизайн-жүйе](diagrams/ui/13-design-system.png)
+
+### 8. Сапа
+
+Тест-кейстер: [tests.md](docs/tests.md)
+
+Жобалау үлгісі (State, Strategy), SOLID, қауіпсіздік (STRIDE), өнімділік: [quality.md](docs/quality.md)
+
+Үлгі коды: [code/](code/) (тексеру: `cd labs/code && python -m unittest -v`)
